@@ -3,12 +3,12 @@
   "title": "cloud.m161awm",
   "description": "Velog에 기록한 개발 학습 로그입니다.",
   "url": "https://velog.io/@m161awm",
-  "postCount": 41,
+  "postCount": 42,
   "totalLikes": 56,
   "latestPost": {
-    "title": "[Apache Kafka 3장] 자바로 메시지 보내기",
-    "link": "https://velog.io/@m161awm/Apache-Kafka-Java-messages-to-Kafka-3",
-    "pubDate": "Mon, 16 Nov 2026 01:09:44 GMT"
+    "title": "[Java] 객체 지향과 Class",
+    "link": "https://velog.io/@m161awm/Java-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EA%B3%BC-Class",
+    "pubDate": "Sun, 13 Dec 2026 23:54:06 GMT"
   },
-  "updatedAt": "Mon, 16 Nov 2026 01:09:44 GMT"
+  "updatedAt": "Sun, 13 Dec 2026 23:54:06 GMT"
 }

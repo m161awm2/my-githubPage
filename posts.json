@@ -1,5 +1,13 @@
 [
   {
+    "title": "[Java] 객체 지향과 Class",
+    "link": "https://velog.io/@m161awm/Java-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EA%B3%BC-Class",
+    "pubDate": "Sun, 13 Dec 2026 23:54:06 GMT",
+    "description": "서론 자바의 세상에는 클래스와 객체로 이루어져있다. 그래서 자바에서 클래스라는건 정말 중요하고 이해 할 수 있어야한다. 클래스를 사용하는 이유 클래스를 사용하지 않고, 학생들을 관리하는 한 프로그램을 만들어보겠다. 이렇게 만들고 학생을 늘려야한다면 추가하고 sout",
+    "thumbnail": "",
+    "likes": 0
+  },
+  {
     "title": "[Apache Kafka 3장] 자바로 메시지 보내기",
     "link": "https://velog.io/@m161awm/Apache-Kafka-Java-messages-to-Kafka-3",
     "pubDate": "Mon, 16 Nov 2026 01:09:44 GMT",

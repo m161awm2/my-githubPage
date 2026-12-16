@@ -25,9 +25,9 @@
         "title": "[Apache Kafka 3장] 자바로 메시지 보내기",
         "link": "https://velog.io/@m161awm/Apache-Kafka-Java-messages-to-Kafka-3",
         "tags": [
+          "CS",
           "DE",
           "Java",
-          "OS",
           "kafka",
           "network",
           "빅데이터"

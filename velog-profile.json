@@ -3,12 +3,12 @@
   "title": "cloud.m161awm",
   "description": "Velog에 기록한 개발 학습 로그입니다.",
   "url": "https://velog.io/@m161awm",
-  "postCount": 42,
+  "postCount": 43,
   "totalLikes": 56,
   "latestPost": {
-    "title": "[Java] 객체 지향과 Class",
-    "link": "https://velog.io/@m161awm/Java-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EA%B3%BC-Class",
-    "pubDate": "Sun, 13 Dec 2026 23:54:06 GMT"
+    "title": "[Java] 자바의 메모리 구조",
+    "link": "https://velog.io/@m161awm/Java-%EC%9E%90%EB%B0%94%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0",
+    "pubDate": "Fri, 18 Dec 2026 00:31:39 GMT"
   },
-  "updatedAt": "Sun, 13 Dec 2026 23:54:06 GMT"
+  "updatedAt": "Fri, 18 Dec 2026 00:31:39 GMT"
 }

@@ -1,5 +1,13 @@
 [
   {
+    "title": "[Java] 자바의 메모리 구조",
+    "link": "https://velog.io/@m161awm/Java-%EC%9E%90%EB%B0%94%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0",
+    "pubDate": "Fri, 18 Dec 2026 00:31:39 GMT",
+    "description": "이번 회차에선 자바의 메모리 구조에 대해 알아볼 예정이다.이와 같은 영역은 JVM(Java Virtual Machine) 내부의 핵심 메모리 공간이다.밑 다이어그램은 위 그림보다 더 구체적인데, 이와 같다.메서드 영역 : 컴파일러가 자바 파일을 바이트 코드 .class",
+    "thumbnail": "https://velog.velcdn.com/images/m161awm/post/d53bb8e3-db2f-4337-8adb-28373dd4652f/image.png",
+    "likes": 0
+  },
+  {
     "title": "[Java] 객체 지향과 Class",
     "link": "https://velog.io/@m161awm/Java-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EA%B3%BC-Class",
     "pubDate": "Sun, 13 Dec 2026 23:54:06 GMT",
